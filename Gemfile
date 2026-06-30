@@ -7,3 +7,7 @@ source "https://rubygems.org"
 gem "rubocop", "~> 1.88"
 
 gem "rubocop-performance", "~> 1.26"
+
+gem "puma", "~> 8.0"
+
+gem "rack", "~> 3.2"
