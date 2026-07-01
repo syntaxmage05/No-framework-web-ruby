@@ -18,4 +18,4 @@ Style/StringLiterals:
   EnforcedStyle: double_quotes
 
 Style/FrozenStringLiteralComment:
-  EnforcedStyle: true
+  EnforcedStyle: always_true
